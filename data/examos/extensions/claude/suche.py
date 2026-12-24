@@ -172,7 +172,7 @@ def main():
     # Kurze Grundprinzipien getrennt ausgeben, sonst verdrängen sie die Klausuren (oder umgekehrt).
     for name, gruppe in (("Klausuren", ("zjs", "benchathon")), ("Grundprinzipien", ("grundprinzipien",))):
         print(f"\n## {name}")
-        for wert, f, gemeinsam in [t for t in treffer if t[1]["corpus"] in gruppe][: a.top]:
+        for wert, f, gemeinsam in [t for t in treffer if t[0] > 0 and t[1]["corpus"] in gruppe][: a.top]:
             print(f"{wert:7.1f}  {f['key']}  [{f['zugang']}]  {f['titel']}")
             print(f"         {f['gebiet']} / {f['schwerpunkt']}  ->  {f['ort']}")
             if gemeinsam:
