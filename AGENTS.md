@@ -10,3 +10,6 @@ Every frontend change keeps the app's existing look; new features and fixes must
 - Before finishing, compare the change with neighbouring original screens in light and dark mode.
 
 The rules, the component list and the lint guard are in [docs/development/ui-style.md](docs/development/ui-style.md).
+
+## ExamOS
+Für unbekannte Examensfälle ist der Korpus-Workflow in `data/examos/SEARCH.md` verbindlich: zuerst `data/examos/corpus/INDEX.md` durchsuchen, dann relevanten Schwerpunkt öffnen, `normen_loesung` abgleichen, Grundprinzipien prüfen, vergleichbare Musterlösungen Satz für Satz lesen, eigenes Gutachten ableiten und jeden verwendeten Fall mit `task_key` zitieren. Rohdaten in `data/examos/raw/` sind unveränderte BenGER-Originale und dürfen nie überschrieben werden. Erweiterungen nur original/lizenziert nach `data/examos/extensions/TEMPLATE.md` mit Herkunft, Lizenz, Sachverhalt, Musterlösung und Metadaten.
